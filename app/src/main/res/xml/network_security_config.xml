@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  O USBWebServer atende por HTTP (sem HTTPS). Desde o Android 9 o HTTP comum é bloqueado
+  por padrão, então ele é liberado aqui para o ambiente de testes (emulador e rede local).
+  Em produção, a API deveria usar HTTPS e esta liberação seria removida.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
